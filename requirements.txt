@@ -1,0 +1,7 @@
+libraries required :- 
+1. Pandas
+2. Numpy
+3. Scikit-Learn
+4. matplotlib
+5. Streamlit
+6. statsmodel
