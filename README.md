@@ -102,6 +102,6 @@ Model Comparison: Benchmarking tool for stakeholders to audit performance
 
 --------------------------------------------------------------------------------
 🔗 Project Links
-Full Research Paper
-Live Streamlit App
-Project Walkthrough Video
+* Full Research Paper
+* Live Streamlit App
+* Project Walkthrough Video
